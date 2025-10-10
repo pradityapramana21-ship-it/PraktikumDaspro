@@ -11,6 +11,8 @@ public class ifCetakKRS23 {
         if (uktLunas) {
             System.out.println("Pembayaran UKT terverivikasi");
             System.out.print("Silahkan cetak UKT dan minta tanda tangan DPA");
+        } else 
+            System.out.println("Registrasi ditolak. Silakan lunasi UKT terlebih dahulu");
         }
     }
 }
