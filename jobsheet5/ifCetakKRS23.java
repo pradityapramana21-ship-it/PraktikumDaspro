@@ -13,6 +13,13 @@ public class ifCetakKRS23 {
             System.out.print("Silahkan cetak UKT dan minta tanda tangan DPA");
         } else 
             System.out.println("Registrasi ditolak. Silakan lunasi UKT terlebih dahulu");
+        
+            String hasil = uktLunas 
+            ? "Pembayaran UKT terverifikasi\nSilakan cetak KRS dan minta tanda tangan DPA" 
+            : "Registrasi ditolak. Silakan lunasi UKT terlebih dahulu";
+                System.out.println("\n--- Versi Ternary Operator ---");
+                System.out.println(hasil);
+        sc.close();
         }
     }
-}
+
